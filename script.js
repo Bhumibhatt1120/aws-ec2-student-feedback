@@ -1,0 +1,1 @@
+app.innerHTML=`<section><h2>Project implementation checklist</h2><ul><li>Feedback form</li><li>department</li><li>rating 1–5</li><li>validation</li><li>confirmation.</li></ul><p>This repository includes the documented project scope. Implement and test the remaining backend/cloud features before claiming completion.</p></section>`;
